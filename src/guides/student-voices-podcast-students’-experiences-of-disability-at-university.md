@@ -161,7 +161,9 @@ Ana has ADHD. She speaks here about the emotional impact of trying to mask her A
   <details>
     <summary>Transcript for Eve on Accessibility</summary>
 
-Eve is partially deaf and relies on lip reading to communicate. She speaks here about some of the things she needs for university to be accessible to her: “I lip read to communicate. So, in lectures, I need to see people's faces, so, both the lecturer and other students, when they ask questions. I also have transcription software, which gives me real-time note-taking, which is great because sometimes I just miss a word, I look down to make notes and this then captures and records the lecture for me in real time”
+Eve is partially deaf and relies on lip reading to communicate. She speaks here about some of the things she needs for university to be accessible to her: 
+
+“I lip read to communicate. So, in lectures, I need to see people's faces, so, both the lecturer and other students, when they ask questions. I also have transcription software, which gives me real-time note-taking, which is great because sometimes I just miss a word, I look down to make notes and this then captures and records the lecture for me in real time” 
   </details>
 </div>
 
