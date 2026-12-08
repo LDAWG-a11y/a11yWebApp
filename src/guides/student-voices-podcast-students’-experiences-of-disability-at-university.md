@@ -111,6 +111,8 @@ I think it shouldn't be looked at as purely the difficulty or the disability as 
 
 **Rachel**: I'm Rachel Hutchinson and you've been listening to Student Voices, a podcast to raise awareness of disability experiences in higher education.  
 
+</details>
+
 </fieldset>
 
 ## Why did we make this?
