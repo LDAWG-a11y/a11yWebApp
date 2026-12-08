@@ -28,17 +28,13 @@ We invite you to share the podcast widely. We hope it will be a useful resource 
 
 Our thanks to the University of Westminster and to All Able Ltd for their funding and support for this project.
 
-<fieldset class="audio-container">
+<div role="group" class="audio-container" aria-labelledby="pod1">
+  <h3 id="pod1">Student Voices Podcast</h3>
+    <audio controls aria-labelledby="pod1" src="/audioClips/Student_Voices_Podcast.mp3"></audio>
+    <details>
+      <summary>Transcript</summary>
 
-<legend id="pod1">Student Voices Podcast</legend>
-
-<audio controls aria-labelledby="pod1" src="/audioClips/Student_Voices_Podcast.mp3"></audio>
-
-
-  <details>
-    <summary>Transcript</summary>
-
-    **Rachel**: Hello. This is student voices, a podcast to raise awareness of what having a disability at University can mean. No two people with the same disability have the same day-to-day experience but maybe by listening to our students, we can start to understand a little better and take some positive action. 
+**Rachel**: Hello. This is student voices, a podcast to raise awareness of what having a disability at University can mean. No two people with the same disability have the same day-to-day experience but maybe by listening to our students, we can start to understand a little better and take some positive action. 
  
 My name is Rachel Hutchinson and I'm a lecturer in Psychology at the University of Westminster. I'm also blind in my right eye, which often starts interesting conversations with students. I've spoken to some of our students about their time at university, both the highs and the lows, and they've given me some suggestions based on their experiences. 
  
@@ -111,11 +107,8 @@ I think it shouldn't be looked at as purely the difficulty or the disability as 
 
 **Rachel**: I'm Rachel Hutchinson and you've been listening to Student Voices, a podcast to raise awareness of disability experiences in higher education.  
 
-
   </details>
-  
-
-</fieldset>
+</div>
 
 ## Why did we make this?
 
