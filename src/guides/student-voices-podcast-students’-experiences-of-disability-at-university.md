@@ -32,7 +32,7 @@ Our thanks to the University of Westminster and to All Able Ltd for their fundin
 
 <legend>Student Voices Podcast</legend>
 
-<audio controls src="/audioClips/Student_voices_podcast.mp3"></audio>
+<audio controls src="/audioClips/Student_Voices_Podcast.mp3"></audio>
 
 <details>
 
@@ -141,208 +141,133 @@ We hope you find this resource useful. If you do use it, we’d love to hear how
 
 ## Soundbites
 
-<div role="group" class="audio-container" >
-
-<legend>Ana on Impact of masking</legend>
-
-<audio controls src="/audioClips/Ana_on_impact_of_masking_ADHD.mp3"></audio>
-
-<details>
-
-<summary>Transcript for Ana</summary>
-
-</details>
-
-</fieldset>
-
-
-
-<fieldset class="audio-container">
-
-<legend>Eve on Accessibility</legend>
-
-<audio controls src="/audioClips/Eve_on_accessiblity.mp3"></audio>
-
-<details>
-
-<summary>Transcript for Eve on Accessibility</summary>
-
-</details>
-
-</fieldset>
-
-
-
-<fieldset class="audio-container">
-
-<legend>Eve on the Importance of Representation</legend>
-
-<audio controls src="/audioClips/Eve_on_the_importance_of_representation_music.mp3"></audio>
-
-<details>
-
-<summary>Transcript for Eve on representation</summary>
-
-</details>
-
-</fieldset>
-
-
-
-<fieldset class="audio-container">
-
-<legend>Eve Speaks About her First Day</legend>
-
-<audio controls src="/audioClips/"></audio>
-
-<details>
-
-<summary>Transcript for Eve's first day</summary>
-
-</details>
-
-</fieldset>
-
-
-
-<fieldset class="audio-container">
-
-<legend>Laura on Attending Lectures</legend>
-
-<audio controls src="/audioClips/"></audio>
-
-<details>
-
-<summary>Transcript for Laura on lectures</summary>
-
-</details>
-
-</fieldset>
-
-
-
-<fieldset class="audio-container">
-
-<legend>Laura on why she Needs Course Materials Online</legend>
-
-<audio controls src="/audioClips/"></audio>
-
-<details>
-
-<summary>Transcript for Lauara on online materials</summary>
-
-</details>
-
-</fieldset>
-
-
-
-<fieldset class="audio-container">
-
-<legend>Lila on navigating DSA</legend>
-
-<audio controls src="/audioClips/"></audio>
-
-<details>
-
-<summary>Transcript for Lila</summary>
-
-</details>
-
-</fieldset>
-
-
-
-<fieldset class="audio-container">
-
-<legend>Natalia on Feeling Welcomed and Accepted</legend>
-
-<audio controls src="/audioClips/"></audio>
-
-<details>
-
-<summary>Transcript for Natalia on feeling welcomed</summary>
-
-</details>
-
-</fieldset>
-
-
-
-<fieldset class="audio-container">
-
-<legend>Natalia on Stimming</legend>
-
-<audio controls src="/audioClips/"></audio>
-
-<details>
-
-<summary>Transcript for Natalia on Stimming</summary>
-
-</details>
-
-</fieldset>
-
-
-
-<fieldset class="audio-container">
-
-<legend></legend>
-
-<audio controls src="/audioClips/"></audio>
-
-<details>
-
-<summary></summary>
-
-</details>
-
-</fieldset>
-
-
-
-<fieldset class="audio-container">
-
-<legend>Zainab on Accessibility</legend>
-
-<audio controls src="/audioClips/"></audio>
-
-<details>
-
-<summary>Transcript for Zainab on accessibility</summary>
-
-</details>
-
-</fieldset>
-
-
-
-<fieldset class="audio-container">
-
-<legend>Zainab on Making University More Inclusive</legend>
-
-<audio controls src="/audioClips/"></audio>
-
-<details>
-
-<summary>Transcript for Zainab on making university inclusive</summary>
-
-</details>
-
-</fieldset>
-
-
-
-<fieldset class="audio-container">
-
-<legend>Zainab Speaks About her First Day</legend>
-
-<audio controls src="/audioClips/"></audio>
-
-<details>
-
-<summary>Transcript for Zainab on her first day</summary>
-
-</details>
-
-</fieldset>
+<div role="group" class="audio-container" aria-labelledby="pod2">
+  <h3 id="pod2">Ana on Impact of masking</h3>
+  <audio controls src="/audioClips/Ana_on_impact_of_masking_ADHD.mp3"></audio>
+  <details>
+  <summary>Transcript for Ana</summary>
+  </details>
+</div>
+
+
+<div role="group" class="audio-container" aria-labelledby="pod3">
+  <h3 id="pod3">Eve on Accessibility</h3>
+  <audio controls src="/audioClips/Eve_on_accessiblity.mp3"></audio>
+  <details>
+    <summary>Transcript for Eve on Accessibility</summary>
+  </details>
+</div>
+
+
+<div role="group" class="audio-container" aria-labelledby="pod4">
+  <h3 id="pod4">Eve on the Importance of Representation</h3>
+  <figure>
+  <figcaption>Without background music</figcaption>
+    <audio controls src="/audioClips/Eve_on_the_importance_of_representation.mp3"></audio>
+  </figure>
+  <figure>
+    <figcaption>With background music</figcaption>
+    <audio controls src="/audioClips/Eve_on_the_importance_of_representation_music.mp3"></audio>
+  </figure>
+  <details>
+    <summary>Transcript for Eve on representation</summary>
+  </details>
+</div>
+
+
+<div role="group" class="audio-container" aria-labelledby="pod5">
+  <h3 id="pod5">Eve Speaks About her First Day</h3>
+  <figure>
+    <figcaption>Without background music</figcaption>
+    <audio controls src="/audioClips/Eve_speaks_about_her_first_day.mp3"></audio>
+  </figure>
+  <figure>
+    <figcaption>With background music</figcaption>
+    <audio controls src="/audioClips/Eve_speaks_about_her_first_day_music.mp3"></audio>
+  </figure>
+  <details>
+    <summary>Transcript for Eve's first day</summary>
+  </details>
+</div>
+
+
+<div role="group" class="audio-container" aria-labelledby="pod6">
+  <h3 id="pod6">Laura on Attending Lectures</h3>
+  <audio controls src="/audioClips/Laura_on_attending_lectures.mp3"></audio>
+  <details>
+    <summary>Transcript for Laura on lectures</summary>
+  </details>
+</div>
+
+
+<div role="group" class="audio-container" aria-labelledby="pod7">
+  <h3 id="pod7">Laura on why she Needs Course Materials Online</h3>
+  <audio controls src="/audioClips/Laura_on_why_she_needs_course_materials_online.mp3"></audio>
+  <details>
+    <summary>Transcript for Lauara on online materials</summary>
+  </details>
+</div>
+
+
+<div role="group" class="audio-container" aria-labelledby="pod8">
+  <h3 id="pod8">Lila on navigating DSA</h3>
+  <audio controls src="/audioClips/Lila_on_navigating_DSA.mp3"></audio>
+  <details>
+    <summary>Transcript for Lila</summary>
+  </details>
+</div>
+
+
+<div role="group" class="audio-container" aria-labelledby="pod9">
+  <h3 id="pod9">Natalia on Feeling Welcomed and Accepted</h3>
+  <audio controls src="/audioClips/Natalia_on_feeling_welcomed_and_accepted.mp3"></audio>
+  <details>
+    <summary>Transcript for Natalia on feeling welcomed</summary>
+  </details>
+</div>
+
+
+<div role="group" class="audio-container" aria-labelledby="pod10">
+  <h3 id="pod10">Natalia on Stimming</h3>
+  <audio controls src="/audioClips/Natalia_talks_about_stimming.mp3"></audio>
+  <details>
+    <summary>Transcript for Natalia on Stimming</summary>
+  </details>
+</div>
+
+
+<div role="group" class="audio-container" aria-labelledby="pod11">
+  <h3 id="pod11">Zainab on Accessibility</h3>
+  <figure>
+    <figcaption>With background music</figcaption>
+    <audio controls src="/audioClips/Zainab_on_accessibility_music.mp3"></audio>
+  </figure>
+  <details>
+    <summary>Transcript for Zainab on accessibility</summary>
+  </details>
+</div>
+
+
+<div role="group" class="audio-container" aria-labelledby="pod12">
+  <h3 id="pod12">Zainab on Making University More Inclusive</h3>
+  <audio controls src="/audioClips/Zainab_on_making_university_more_inclusive.mp3"></audio>
+  <details>
+    <summary>Transcript for Zainab on making university inclusive</summary>
+  </details>
+</div>
+
+
+<div role="group" class="audio-container" aria-labelledby="pod13">
+  <h3 id="pod13">Zainab Speaks About her First Day</h3>
+  <figure>
+    <figcaption>Without background music</figcaption>
+    <audio controls src="/audioClips/Zainab_speaks_about_her_first_day.mp3"></audio>
+  </figure>
+  <figure>
+    <figcaption>With background music</figcaption>
+    <audio controls src="/audioClips/Zainab_speaks_about_her_first_day__music.mp3"></audio>
+  </figure>
+  <details>
+  <summary>Transcript for Zainab on her first day</summary>
+  </details>
+</div>
