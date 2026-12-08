@@ -141,15 +141,15 @@ We hope you find this resource useful. If you do use it, we’d love to hear how
 
 ## Soundbites
 
-<fieldset class="audio-container">
+<div role="group" class="audio-container" >
 
 <legend>Ana on Impact of masking</legend>
 
-<audio controls src=""></audio>
+<audio controls src="/audioClips/Ana_on_impact_of_masking_ADHD.mp3"></audio>
 
 <details>
 
-<summary></summary>
+<summary>Transcript for Ana</summary>
 
 </details>
 
@@ -161,11 +161,11 @@ We hope you find this resource useful. If you do use it, we’d love to hear how
 
 <legend>Eve on Accessibility</legend>
 
-<audio controls src=""></audio>
+<audio controls src="/audioClips/Eve_on_accessiblity.mp3"></audio>
 
 <details>
 
-<summary></summary>
+<summary>Transcript for Eve on Accessibility</summary>
 
 </details>
 
@@ -177,11 +177,11 @@ We hope you find this resource useful. If you do use it, we’d love to hear how
 
 <legend>Eve on the Importance of Representation</legend>
 
-<audio controls src=""></audio>
+<audio controls src="/audioClips/Eve_on_the_importance_of_representation_music.mp3"></audio>
 
 <details>
 
-<summary></summary>
+<summary>Transcript for Eve on representation</summary>
 
 </details>
 
@@ -193,11 +193,11 @@ We hope you find this resource useful. If you do use it, we’d love to hear how
 
 <legend>Eve Speaks About her First Day</legend>
 
-<audio controls src=""></audio>
+<audio controls src="/audioClips/"></audio>
 
 <details>
 
-<summary></summary>
+<summary>Transcript for Eve's first day</summary>
 
 </details>
 
@@ -209,11 +209,11 @@ We hope you find this resource useful. If you do use it, we’d love to hear how
 
 <legend>Laura on Attending Lectures</legend>
 
-<audio controls src=""></audio>
+<audio controls src="/audioClips/"></audio>
 
 <details>
 
-<summary></summary>
+<summary>Transcript for Laura on lectures</summary>
 
 </details>
 
@@ -223,13 +223,13 @@ We hope you find this resource useful. If you do use it, we’d love to hear how
 
 <fieldset class="audio-container">
 
-<legend>Laura on why she Needs Course materials Online</legend>
+<legend>Laura on why she Needs Course Materials Online</legend>
 
-<audio controls src=""></audio>
+<audio controls src="/audioClips/"></audio>
 
 <details>
 
-<summary></summary>
+<summary>Transcript for Lauara on online materials</summary>
 
 </details>
 
@@ -241,11 +241,11 @@ We hope you find this resource useful. If you do use it, we’d love to hear how
 
 <legend>Lila on navigating DSA</legend>
 
-<audio controls src=""></audio>
+<audio controls src="/audioClips/"></audio>
 
 <details>
 
-<summary></summary>
+<summary>Transcript for Lila</summary>
 
 </details>
 
@@ -257,11 +257,11 @@ We hope you find this resource useful. If you do use it, we’d love to hear how
 
 <legend>Natalia on Feeling Welcomed and Accepted</legend>
 
-<audio controls src=""></audio>
+<audio controls src="/audioClips/"></audio>
 
 <details>
 
-<summary></summary>
+<summary>Transcript for Natalia on feeling welcomed</summary>
 
 </details>
 
@@ -273,11 +273,11 @@ We hope you find this resource useful. If you do use it, we’d love to hear how
 
 <legend>Natalia on Stimming</legend>
 
-<audio controls src=""></audio>
+<audio controls src="/audioClips/"></audio>
 
 <details>
 
-<summary></summary>
+<summary>Transcript for Natalia on Stimming</summary>
 
 </details>
 
@@ -289,7 +289,7 @@ We hope you find this resource useful. If you do use it, we’d love to hear how
 
 <legend></legend>
 
-<audio controls src=""></audio>
+<audio controls src="/audioClips/"></audio>
 
 <details>
 
@@ -305,11 +305,11 @@ We hope you find this resource useful. If you do use it, we’d love to hear how
 
 <legend>Zainab on Accessibility</legend>
 
-<audio controls src=""></audio>
+<audio controls src="/audioClips/"></audio>
 
 <details>
 
-<summary></summary>
+<summary>Transcript for Zainab on accessibility</summary>
 
 </details>
 
@@ -321,11 +321,11 @@ We hope you find this resource useful. If you do use it, we’d love to hear how
 
 <legend>Zainab on Making University More Inclusive</legend>
 
-<audio controls src=""></audio>
+<audio controls src="/audioClips/"></audio>
 
 <details>
 
-<summary></summary>
+<summary>Transcript for Zainab on making university inclusive</summary>
 
 </details>
 
@@ -337,11 +337,11 @@ We hope you find this resource useful. If you do use it, we’d love to hear how
 
 <legend>Zainab Speaks About her First Day</legend>
 
-<audio controls src=""></audio>
+<audio controls src="/audioClips/"></audio>
 
 <details>
 
-<summary></summary>
+<summary>Transcript for Zainab on her first day</summary>
 
 </details>
 
