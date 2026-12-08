@@ -36,6 +36,7 @@ module.exports = eleventyConfig => {
   eleventyConfig.addPassthroughCopy('src/advents/adventStyles');
   eleventyConfig.addPassthroughCopy('src/advents/adventScripts');
   eleventyConfig.addPassthroughCopy('src/advents/xmas-icons');
+  eleventyConfig.addPassthroughCopy('src/audioClips');
   eleventyConfig.addPlugin(syntaxHighlight);
   eleventyConfig.addPlugin(pluginTOC, {
     tags: ['h2', 'h3'],
