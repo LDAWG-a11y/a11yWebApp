@@ -30,9 +30,9 @@ Our thanks to the University of Westminster and to All Able Ltd for their fundin
 
 <fieldset class="audio-container">
 
-<legend>Student Voices Podcast</legend>
+<legend id="pod1">Student Voices Podcast</legend>
 
-<audio controls src="/audioClips/Student_Voices_Podcast.mp3"></audio>
+<audio controls aria-labelledby="pod1" src="/audioClips/Student_Voices_Podcast.mp3"></audio>
 
 
   <details>
@@ -145,7 +145,7 @@ We hope you find this resource useful. If you do use it, we’d love to hear how
 
 <div role="group" class="audio-container" aria-labelledby="pod2">
   <h3 id="pod2">Ana on Impact of masking</h3>
-  <audio controls src="/audioClips/Ana_on_impact_of_masking_ADHD.mp3"></audio>
+  <audio controls aria-labelledby="pod2" src="/audioClips/Ana_on_impact_of_masking_ADHD.mp3"></audio>
   <details>
   <summary>Transcript for Ana</summary>
 
@@ -157,7 +157,7 @@ Ana has ADHD. She speaks here about the emotional impact of trying to mask her A
 
 <div role="group" class="audio-container" aria-labelledby="pod3">
   <h3 id="pod3">Eve on Accessibility</h3>
-  <audio controls src="/audioClips/Eve_on_accessiblity.mp3"></audio>
+  <audio controls aria-labelledby="pod3" src="/audioClips/Eve_on_accessiblity.mp3"></audio>
   <details>
     <summary>Transcript for Eve on Accessibility</summary>
 
@@ -170,12 +170,12 @@ Eve is partially deaf and relies on lip reading to communicate. She speaks here 
 <div role="group" class="audio-container" aria-labelledby="pod4">
   <h3 id="pod4">Eve on the Importance of Representation</h3>
   <figure>
-  <figcaption>Without background music</figcaption>
-    <audio controls src="/audioClips/Eve_on_the_importance_of_representation.mp3"></audio>
+  <figcaption id="capt4a">Without background music:</figcaption>
+    <audio controls aria-labelledby="pod4 capt4a" src="/audioClips/Eve_on_the_importance_of_representation.mp3"></audio>
   </figure>
   <figure>
-    <figcaption>With background music</figcaption>
-    <audio controls src="/audioClips/Eve_on_the_importance_of_representation_music.mp3"></audio>
+    <figcaption id="capt4b">With background music:</figcaption>
+    <audio controls aria-labelledby="pod4 capt4b" src="/audioClips/Eve_on_the_importance_of_representation_music.mp3"></audio>
   </figure>
   <details>
     <summary>Transcript for Eve on representation</summary>
@@ -189,12 +189,12 @@ Eve is partially deaf and relies on lip reading to communicate. She speaks about
 <div role="group" class="audio-container" aria-labelledby="pod5">
   <h3 id="pod5">Eve Speaks About her First Day</h3>
   <figure>
-    <figcaption>Without background music</figcaption>
-    <audio controls src="/audioClips/Eve_speaks_about_her_first_day.mp3"></audio>
+    <figcaption id="capt5a">Without background music:</figcaption>
+    <audio controls aria-labelledby="pod5 capt5a" src="/audioClips/Eve_speaks_about_her_first_day.mp3"></audio>
   </figure>
   <figure>
-    <figcaption>With background music</figcaption>
-    <audio controls src="/audioClips/Eve_speaks_about_her_first_day_music.mp3"></audio>
+    <figcaption id="capt5b">With background music:</figcaption>
+    <audio controls aria-labelledby="pod5 capt5b" src="/audioClips/Eve_speaks_about_her_first_day_music.mp3"></audio>
   </figure>
   <details>
     <summary>Transcript for Eve's first day</summary>
@@ -207,7 +207,7 @@ Eve is partially deaf and relies on lip reading to communicate. She remembers he
 
 <div role="group" class="audio-container" aria-labelledby="pod6">
   <h3 id="pod6">Laura on Attending Lectures</h3>
-  <audio controls src="/audioClips/Laura_on_attending_lectures.mp3"></audio>
+  <audio controls aria-labelledby="pod6" src="/audioClips/Laura_on_attending_lectures.mp3"></audio>
   <details>
     <summary>Transcript for Laura on lectures</summary>
 
@@ -219,7 +219,7 @@ Laura has autism, POTS, chronic pain and fatigue. She speaks about her experienc
 
 <div role="group" class="audio-container" aria-labelledby="pod7">
   <h3 id="pod7">Laura on why she Needs Course Materials Online</h3>
-  <audio controls src="/audioClips/Laura_on_why_she_needs_course_materials_online.mp3"></audio>
+  <audio controls aria-labelledby="pod7" src="/audioClips/Laura_on_why_she_needs_course_materials_online.mp3"></audio>
   <details>
     <summary>Transcript for Lauara on online materials</summary>
 
@@ -232,7 +232,7 @@ So that if I'm not going into University, I don't have to worry about not having
 
 <div role="group" class="audio-container" aria-labelledby="pod8">
   <h3 id="pod8">Lila on navigating DSA</h3>
-  <audio controls src="/audioClips/Lila_on_navigating_DSA.mp3"></audio>
+  <audio controls aria-labelledby="pod8" src="/audioClips/Lila_on_navigating_DSA.mp3"></audio>
   <details>
     <summary>Transcript for Lila</summary>
 
@@ -244,7 +244,7 @@ Lila has dyslexia, dyspraxia, and is waiting for an autism assessment. She speak
 
 <div role="group" class="audio-container" aria-labelledby="pod9">
   <h3 id="pod9">Natalia on Feeling Welcomed and Accepted</h3>
-  <audio controls src="/audioClips/Natalia_on_feeling_welcomed_and_accepted.mp3"></audio>
+  <audio controls aria-labelledby="pod9" src="/audioClips/Natalia_on_feeling_welcomed_and_accepted.mp3"></audio>
   <details>
     <summary>Transcript for Natalia on feeling welcomed</summary>
 
@@ -256,7 +256,7 @@ Natalia has ADHD. She talks here about the importance of feeling welcomed and ac
 
 <div role="group" class="audio-container" aria-labelledby="pod10">
   <h3 id="pod10">Natalia on Stimming</h3>
-  <audio controls src="/audioClips/Natalia_talks_about_stimming.mp3"></audio>
+  <audio controls aria-labelledby="pod10" src="/audioClips/Natalia_talks_about_stimming.mp3"></audio>
   <details>
     <summary>Transcript for Natalia on Stimming</summary>
 
@@ -269,8 +269,12 @@ Natalia has ADHD. She speaks here about stimming: 
 <div role="group" class="audio-container" aria-labelledby="pod11">
   <h3 id="pod11">Zainab on Accessibility</h3>
   <figure>
-    <figcaption>With background music</figcaption>
-    <audio controls src="/audioClips/Zainab_on_accessibility_music.mp3"></audio>
+    <figcaption id="capt11a">Without background music:</figcaption>
+    <audio controls aria-labelledby="pod11 capt11a" src="/audioClips/Zainab_on_accessibility.mp3"></audio>
+  </figure>
+  <figure>
+    <figcaption id="capt11b">With background music:</figcaption>
+    <audio controls aria-labelledby="pod11 capt11b" src="/audioClips/Zainab_on_accessibility_music.mp3"></audio>
   </figure>
   <details>
     <summary>Transcript for Zainab on accessibility</summary>
@@ -283,7 +287,7 @@ Zainab has a visual impairment.  She explains here some of the things she needs
 
 <div role="group" class="audio-container" aria-labelledby="pod12">
   <h3 id="pod12">Zainab on Making University More Inclusive</h3>
-  <audio controls src="/audioClips/Zainab_on_making_university_more_inclusive.mp3"></audio>
+  <audio controls aria-labelledby="pod12" src="/audioClips/Zainab_on_making_university_more_inclusive.mp3"></audio>
   <details>
     <summary>Transcript for Zainab on making university inclusive</summary>
 
@@ -296,12 +300,12 @@ Zainab has a visual impairment. She speaks here about why it was important to he
 <div role="group" class="audio-container" aria-labelledby="pod13">
   <h3 id="pod13">Zainab Speaks About her First Day</h3>
   <figure>
-    <figcaption>Without background music</figcaption>
-    <audio controls src="/audioClips/Zainab_speaks_about_her_first_day.mp3"></audio>
+    <figcaption id="capt13a">Without background music</figcaption>
+    <audio controls aria-labelledby="pod13 capt13a" src="/audioClips/Zainab_speaks_about_her_first_day.mp3"></audio>
   </figure>
   <figure>
-    <figcaption>With background music</figcaption>
-    <audio controls src="/audioClips/Zainab_speaks_about_her_first_day__music.mp3"></audio>
+    <figcaption id="capt13b">With background music</figcaption>
+    <audio controls aria-labelledby="pod13 capt13b" src="/audioClips/Zainab_speaks_about_her_first_day__music.mp3"></audio>
   </figure>
   <details>
   <summary>Transcript for Zainab on her first day</summary>
