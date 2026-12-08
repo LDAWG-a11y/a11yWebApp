@@ -3,7 +3,7 @@ title: "Student Voices podcast: students’ experiences of disability at Univers
 summary: University of Westminster student co-creator project focussed on the
   voices of disabled students and how we share these voices with staff to
   humanise the work we do to improve accessibility.
-author: admin
+author: rhutchinson
 date: 2026-12-08
 toc: false
 tags:
@@ -28,7 +28,19 @@ We invite you to share the podcast widely. We hope it will be a useful resource 
 
 Our thanks to the University of Westminster and to All Able Ltd for their funding and support for this project.
 
-MAIN PODCAST GOES HERE
+<fieldset>
+
+<legend>Student Voices Podcast</legend>
+
+<audio controls src="/audioClips/Student_voices_podcast.mp3"></audio>
+
+<details>
+
+<summary>Transcript</summary>
+
+test
+
+</fieldset>
 
 ## Why did we make this?
 
@@ -55,3 +67,15 @@ This made me reflect on how I can embed some of the students’ suggestions into
 We hope you find this resource useful. If you do use it, we’d love to hear how you’ve put it into practice and what your thoughts are. Please send any questions, suggestions or feedback to Rachel Hutchinson r.hutchinson@westminster.ac.uk
 
 ## Soundbites
+
+<fieldset>
+
+<legend>New</legend>
+
+<audio controls src=""></audio>
+
+<details>
+
+<summary></summary>
+
+</fieldset>
