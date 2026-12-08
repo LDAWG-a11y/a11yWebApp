@@ -28,7 +28,7 @@ We invite you to share the podcast widely. We hope it will be a useful resource 
 
 Our thanks to the University of Westminster and to All Able Ltd for their funding and support for this project.
 
-<fieldset>
+<fieldset class="audio-container">
 
 <legend>Student Voices Podcast</legend>
 
@@ -141,14 +141,208 @@ We hope you find this resource useful. If you do use it, we’d love to hear how
 
 ## Soundbites
 
-<fieldset>
+<fieldset class="audio-container">
 
-<legend>New</legend>
+<legend>Ana on Impact of masking</legend>
 
 <audio controls src=""></audio>
 
 <details>
 
 <summary></summary>
+
+</details>
+
+</fieldset>
+
+
+
+<fieldset class="audio-container">
+
+<legend>Eve on Accessibility</legend>
+
+<audio controls src=""></audio>
+
+<details>
+
+<summary></summary>
+
+</details>
+
+</fieldset>
+
+
+
+<fieldset class="audio-container">
+
+<legend>Eve on the Importance of Representation</legend>
+
+<audio controls src=""></audio>
+
+<details>
+
+<summary></summary>
+
+</details>
+
+</fieldset>
+
+
+
+<fieldset class="audio-container">
+
+<legend>Eve Speaks About her First Day</legend>
+
+<audio controls src=""></audio>
+
+<details>
+
+<summary></summary>
+
+</details>
+
+</fieldset>
+
+
+
+<fieldset class="audio-container">
+
+<legend>Laura on Attending Lectures</legend>
+
+<audio controls src=""></audio>
+
+<details>
+
+<summary></summary>
+
+</details>
+
+</fieldset>
+
+
+
+<fieldset class="audio-container">
+
+<legend>Laura on why she Needs Course materials Online</legend>
+
+<audio controls src=""></audio>
+
+<details>
+
+<summary></summary>
+
+</details>
+
+</fieldset>
+
+
+
+<fieldset class="audio-container">
+
+<legend>Lila on navigating DSA</legend>
+
+<audio controls src=""></audio>
+
+<details>
+
+<summary></summary>
+
+</details>
+
+</fieldset>
+
+
+
+<fieldset class="audio-container">
+
+<legend>Natalia on Feeling Welcomed and Accepted</legend>
+
+<audio controls src=""></audio>
+
+<details>
+
+<summary></summary>
+
+</details>
+
+</fieldset>
+
+
+
+<fieldset class="audio-container">
+
+<legend>Natalia on Stimming</legend>
+
+<audio controls src=""></audio>
+
+<details>
+
+<summary></summary>
+
+</details>
+
+</fieldset>
+
+
+
+<fieldset class="audio-container">
+
+<legend></legend>
+
+<audio controls src=""></audio>
+
+<details>
+
+<summary></summary>
+
+</details>
+
+</fieldset>
+
+
+
+<fieldset class="audio-container">
+
+<legend>Zainab on Accessibility</legend>
+
+<audio controls src=""></audio>
+
+<details>
+
+<summary></summary>
+
+</details>
+
+</fieldset>
+
+
+
+<fieldset class="audio-container">
+
+<legend>Zainab on Making University More Inclusive</legend>
+
+<audio controls src=""></audio>
+
+<details>
+
+<summary></summary>
+
+</details>
+
+</fieldset>
+
+
+
+<fieldset class="audio-container">
+
+<legend>Zainab Speaks About her First Day</legend>
+
+<audio controls src=""></audio>
+
+<details>
+
+<summary></summary>
+
+</details>
 
 </fieldset>
