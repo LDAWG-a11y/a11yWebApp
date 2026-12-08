@@ -34,11 +34,11 @@ Our thanks to the University of Westminster and to All Able Ltd for their fundin
 
 <audio controls src="/audioClips/Student_Voices_Podcast.mp3"></audio>
 
-<details>
 
-<summary>Transcript</summary>
+  <details>
+    <summary>Transcript</summary>
 
-**Rachel**: Hello. This is student voices, a podcast to raise awareness of what having a disability at University can mean. No two people with the same disability have the same day-to-day experience but maybe by listening to our students, we can start to understand a little better and take some positive action. 
+    **Rachel**: Hello. This is student voices, a podcast to raise awareness of what having a disability at University can mean. No two people with the same disability have the same day-to-day experience but maybe by listening to our students, we can start to understand a little better and take some positive action. 
  
 My name is Rachel Hutchinson and I'm a lecturer in Psychology at the University of Westminster. I'm also blind in my right eye, which often starts interesting conversations with students. I've spoken to some of our students about their time at university, both the highs and the lows, and they've given me some suggestions based on their experiences. 
  
@@ -111,7 +111,9 @@ I think it shouldn't be looked at as purely the difficulty or the disability as 
 
 **Rachel**: I'm Rachel Hutchinson and you've been listening to Student Voices, a podcast to raise awareness of disability experiences in higher education.  
 
-</details>
+
+  </details>
+  
 
 </fieldset>
 
@@ -146,18 +148,22 @@ We hope you find this resource useful. If you do use it, we’d love to hear how
   <audio controls src="/audioClips/Ana_on_impact_of_masking_ADHD.mp3"></audio>
   <details>
   <summary>Transcript for Ana</summary>
+
+Ana has ADHD. She speaks here about the emotional impact of trying to mask her ADHD: 
+
+“It will lead to this depression where you're like feeling so down about your own self, about something that you cannot change, and you feel like you're alone with it. I felt like, I need to hide a good chunk of who I was, and I just need to get on with it. And people can't tell that it's uncomfortable for you. Maybe like one of those wool jumpers. Does that make sense? And it's like really stingy and you're uncomfortable and it really wears on you emotionally.”
   </details>
 </div>
-
 
 <div role="group" class="audio-container" aria-labelledby="pod3">
   <h3 id="pod3">Eve on Accessibility</h3>
   <audio controls src="/audioClips/Eve_on_accessiblity.mp3"></audio>
   <details>
     <summary>Transcript for Eve on Accessibility</summary>
+
+Eve is partially deaf and relies on lip reading to communicate. She speaks here about some of the things she needs for university to be accessible to her: “I lip read to communicate. So, in lectures, I need to see people's faces, so, both the lecturer and other students, when they ask questions. I also have transcription software, which gives me real-time note-taking, which is great because sometimes I just miss a word, I look down to make notes and this then captures and records the lecture for me in real time”
   </details>
 </div>
-
 
 <div role="group" class="audio-container" aria-labelledby="pod4">
   <h3 id="pod4">Eve on the Importance of Representation</h3>
@@ -171,9 +177,12 @@ We hope you find this resource useful. If you do use it, we’d love to hear how
   </figure>
   <details>
     <summary>Transcript for Eve on representation</summary>
+
+Eve is partially deaf and relies on lip reading to communicate. She speaks about how she felt when a member of staff mentioned their own disability: 
+
+“one of the most memorable events I suppose of being at the University was when one of the lecturers at the start of the lecture introduced herself and described her hearing loss, she said that she wore a hearing aid and that she wouldn't be able to hear if you asked a question and that she might have to come and speak to you, you know, as you were seated rather than take questions from the front of the class. It just really helped me because I thought, oh my goodness! I can be deaf and a psychologist, you know, I can be deaf and work as a lecturer. So, and it also made me feel more like I belonged in the group and that I wasn't this outsider coming in with a disability. And there were other people who were having the same experiences and had managed to do well, in this career. So, yeah, it was great.” 
   </details>
 </div>
-
 
 <div role="group" class="audio-container" aria-labelledby="pod5">
   <h3 id="pod5">Eve Speaks About her First Day</h3>
@@ -187,54 +196,73 @@ We hope you find this resource useful. If you do use it, we’d love to hear how
   </figure>
   <details>
     <summary>Transcript for Eve's first day</summary>
+
+Eve is partially deaf and relies on lip reading to communicate. She remembers her first day at University: 
+
+“I remember feeling extremely nervous as I came into the building. I wasn't sure how I would be able to communicate with other people, whether I would be able to hear if they were speaking to me or not. I distinctly remember the welcome meeting and sitting quite close to the front, but I looked down and I had folded my body into a pretzel, so my legs were crossed, my arms were crossed, and I'm sort of all squashed down. So I think in hindsight that I was very nervous and my body was reflecting this.” 
   </details>
 </div>
-
 
 <div role="group" class="audio-container" aria-labelledby="pod6">
   <h3 id="pod6">Laura on Attending Lectures</h3>
   <audio controls src="/audioClips/Laura_on_attending_lectures.mp3"></audio>
   <details>
     <summary>Transcript for Laura on lectures</summary>
+
+Laura has autism, POTS, chronic pain and fatigue. She speaks about her experiences of attending lectures: 
+
+“I'm normally in a lot of pain to begin with because I've had to like travel there and go through all of the travel and the tubes and everything. And normally when I get to a lecture, the first thing I'm thinking of is I need to get to this place I sit every time, so I try to arrive a lot earlier so I can sit in the same spot. So it's kind of stressful just to get into the lecture. And then like in lectures, there's a lot of noise around. I can hear everything all at once, but my brain can't pick something to focus on. So all the time, it's like the surprise noise, like a jacket coming off, that’ll pull me away. It's just hard to focus all on one lecture when there's so much background noise at once, going in your ears. it's very like draining almost, because it takes my everything to get in for like two hours. Every like physical thing for two hours, then it's every emotional thing to stay focused and to listen, so, by the time I get home, I'm just finished, because I have no capacity to focus on anything because I've done these two hours of forcing my brain to lock on to this material instead of everything else.” 
   </details>
 </div>
-
 
 <div role="group" class="audio-container" aria-labelledby="pod7">
   <h3 id="pod7">Laura on why she Needs Course Materials Online</h3>
   <audio controls src="/audioClips/Laura_on_why_she_needs_course_materials_online.mp3"></audio>
   <details>
     <summary>Transcript for Lauara on online materials</summary>
+
+Laura has autism, POTS, chronic pain and fatigue. She explains why being able to access content remotely is so important to her: 
+
+“It's really important for me to have electronic materials and seminar materials online and so I can do them remotely in my house. It opens a lot of things and it eases some worries as well 
+So that if I'm not going into University, I don't have to worry about not having the same material as other people and not being there, because I have the material and I can go forward, even if I'm in pain. And I can do it at a different time when I feel better.” 
   </details>
 </div>
-
 
 <div role="group" class="audio-container" aria-labelledby="pod8">
   <h3 id="pod8">Lila on navigating DSA</h3>
   <audio controls src="/audioClips/Lila_on_navigating_DSA.mp3"></audio>
   <details>
     <summary>Transcript for Lila</summary>
+
+Lila has dyslexia, dyspraxia, and is waiting for an autism assessment. She speaks here about her experience of applying for DSA: 
+
+“They said I need to apply for DSA, which is disability student allowance, in order to get some of the things I need. It was very overwhelming on top of starting my degree. And like, the most difficult part of all of this is the fact that I have dyslexia means that these forms are not easy, and the calls are also not easy due to my autism related symptoms.” 
   </details>
 </div>
-
 
 <div role="group" class="audio-container" aria-labelledby="pod9">
   <h3 id="pod9">Natalia on Feeling Welcomed and Accepted</h3>
   <audio controls src="/audioClips/Natalia_on_feeling_welcomed_and_accepted.mp3"></audio>
   <details>
     <summary>Transcript for Natalia on feeling welcomed</summary>
+
+Natalia has ADHD. She talks here about the importance of feeling welcomed and accepted: 
+
+“I think it's very important for disabled students to feel, you know, completely accepted for who you are and your way of working. So it's like when people have that validation, it feels like oxygen. It's like, when you have oxygen, you don't think about it, you just have it -  but when you don't, you start worrying about it and then that distracts you very much from everything else that you're doing. And when you have that oxygen you basically are authentic. You can create your workflows and it's just organic.” 
   </details>
 </div>
-
 
 <div role="group" class="audio-container" aria-labelledby="pod10">
   <h3 id="pod10">Natalia on Stimming</h3>
   <audio controls src="/audioClips/Natalia_talks_about_stimming.mp3"></audio>
   <details>
     <summary>Transcript for Natalia on Stimming</summary>
+
+Natalia has ADHD. She speaks here about stimming: 
+
+“so it really helps me concentrate when I stim, for example. So when I'm in a lecture or in a meeting, it helps doing things such as tapping my hand or doodling or something. And I often feel torn because I need to meet certain societal expectations that are in my head at the same time, I want to relax myself and help myself focus, but I am well aware that if I'm, for example, tapping my hand, I think I might be offending others and that creates like an inner conflict in my head. And you can't really win there, because either way, you end up feeling awkward or you think you offended someone and it's really hard to find that balance. “
   </details>
 </div>
-
 
 <div role="group" class="audio-container" aria-labelledby="pod11">
   <h3 id="pod11">Zainab on Accessibility</h3>
@@ -244,18 +272,24 @@ We hope you find this resource useful. If you do use it, we’d love to hear how
   </figure>
   <details>
     <summary>Transcript for Zainab on accessibility</summary>
+
+Zainab has a visual impairment.  She explains here some of the things she needs to be able to access her course. 
+
+“There are certain things I need as a visually impaired person. And one of those are having materials, any kind of written materials, in electronic format, because I can't read paper at all. So it's really just useless to me. So I need it in a PDF format so I can zoom in as much as possible and I can also use a voiceover feature that will read it back to me. Also having lecture slides in electronic PDF format because when I'm in a lecture theatre, I can't see the board at all. So, having the lecture slides, you know, on my device, where I can see it, means that I'm able to see the board just like everyone else. Also, one of the other things is social communication, specifically, I'm not able to pick up one non-verbal cues such as eye contact and things like that. So I don't know when someone's speaking to me, unless they say my name. So that's what I needed from teachers.” 
   </details>
 </div>
-
 
 <div role="group" class="audio-container" aria-labelledby="pod12">
   <h3 id="pod12">Zainab on Making University More Inclusive</h3>
   <audio controls src="/audioClips/Zainab_on_making_university_more_inclusive.mp3"></audio>
   <details>
     <summary>Transcript for Zainab on making university inclusive</summary>
+
+Zainab has a visual impairment. She speaks here about why it was important to her to speak to someone with a similar experience and how universities could be more inclusive. 
+
+“I chose to track down another student with a visual impairment because I didn't know anyone else who had a visual impairment and who had gone to University. I wanted the real story. I wanted someone who had been to University and lived through it and to kind of just tell me that I was going to be okay, to be honest. That's the main reason why I tracked down another student, I think was more a comfort thing that I wanted. I think also having more people who have disabilities - I think if there was more people who were visually impaired that came to University, and more open stories about it, I think it would make it a lot more inclusive.” 
   </details>
 </div>
-
 
 <div role="group" class="audio-container" aria-labelledby="pod13">
   <h3 id="pod13">Zainab Speaks About her First Day</h3>
@@ -269,5 +303,9 @@ We hope you find this resource useful. If you do use it, we’d love to hear how
   </figure>
   <details>
   <summary>Transcript for Zainab on her first day</summary>
+
+Zainab, a student with visual impairment, speaks about her feelings about starting University: 
+
+“I was absolutely terrified on my first day, I actually have a visual impairment and my first day was the first time I was seeing the campus and I was terrified about things like navigation. I didn't know where to go. I didn't know anyone either which I was also worried about, the social aspects of it, being visually impaired. I don't know if someone is speaking to me unless they say, you know, my name and it's really hard to read, kind of, facial expressions and eye contact. So I was really worried about all those things during my first day.” 
   </details>
 </div>
