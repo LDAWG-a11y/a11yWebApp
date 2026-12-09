@@ -20,10 +20,18 @@ collections:
       - { label: "Author", name: "author", widget: "relation", collection: "authors", value_field: "key", display_fields: [ "name.first", "name.last" ], search_fields: [ "name.first", "name.last" ], default: "Admin", hint: "New authors need to be created before a guide can be attributed to them "}
       - { label: "Date", name: "date", widget: "datetime", format: 'YYYY-MM-DD', hint: "Change this only if you update your guide"}
       - { label: "Table of Contents (TOC)", name: "toc", widget: "boolean", default: false, hint: "Only add a TOC if there 4 or more heading 2s" }
-      - { label: "Tags", name: "tags", widget: "list", hint: "Tags are case sensitive, so html and HTML are not the same tag, so please ensure you have checked a tag exists, before creating a new one, as a typo or case mismatch will cause a system error", default: Untagged, summary: "{{fields.tag}}", field: { label: "Tag", name: "tag", widget: "string" }}
+      - { label: "Tags", name: "tags", widget: "guide-tag-relation", collection: "guideTags", file: "catalogue", value_field: "tags.*", search_fields: ["tags.*"], display_fields: ["tags.*"], multiple: true, min: 1, max: 5, options_length: 1000, hint: "Select between one and five tags. Publish new tags before using them. [Add a new tag (opens in a new tab)](/admin/#/collections/guideTags/entries/catalogue)." }
       - { label: "Include files", name: "file", widget: "file", required: false, media_folder: "/src/docs", public_folder: "/public/docs", media_library: {config: {multiple: true}} }
       - { label: "Page content", name: "body", widget: "markdown" }
       - { label: "isGuide", name: "isGuide", default: true, widget: "hidden" }
+  - name: "guideTags"
+    label: "Guide Tags"
+    files:
+      - name: "catalogue"
+        label: "Guide tag catalogue"
+        file: "/src/_data/guideTags.json"
+        fields:
+          - { label: "New tag", name: "tags", widget: "guide-tag-list", hint: "Add a new tag, then publish the catalogue before using it on a guide." }
   - name: "authors"
     label: "Authors"
     create: true

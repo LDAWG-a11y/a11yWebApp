@@ -47,11 +47,9 @@ This toggle switch is off by default, so no table of contents will be displayed,
 
 ### Tags
 
-A Guide must have at least 1 tag and it should not ever have more than 5. Tags help users find related content in the system or search by a particular topic. At present, there is a potential issue with tags, that you need to consider before adding them. If we create a tag that already exists in the system but does not exactly match the case (lowercase uppercase), this will cause a publishing error and your guide will not be published. This will be resolved at a later date, but in the interim, visit https://www.makethingsaccessible.com/guides/ and open the Filters accordion, all current tags are available there, if using a tag that already exists, ensure that it is typed exactly as displayed in the Filter by tag section. You can of course create a new tag, but please ensure that the spelling and case is correct when you do, as an example WCAG (All capitals), PHP (All capitals).
+A guide must have between one and five tags. Select existing tags from the Tags dropdown; start typing to search. Tags help users find related content.
 
-There is an Add Tags button, which when clicked will expand the panel and reveal an input, this is where you type your tag name. To add another, simply click tha Add Tags button and an additional input will be revealed.
-
-![The create tag option, displaying the expanded input after clicking the Add tags button](https://user-images.githubusercontent.com/112703337/213134359-dd4a8119-5cc2-4b06-a8bc-c314e6f1beec.png)
+To add a new tag, open **Guide Tags** in Contents, enter its name and select **Add tag**. Existing tags are shown below and cannot be edited here. Duplicate names are rejected regardless of case. Publish the catalogue change through Workflow; the guide's tag dropdown in the other tab updates without reloading.
 
 ### Include Files
 
