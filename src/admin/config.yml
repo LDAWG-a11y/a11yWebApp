@@ -28,14 +28,16 @@ collections:
     label: "Authors"
     create: true
     format: json
-    identifier_field: name
+    identifier_field: key
+    summary: "{{fields.name.first}} {{fields.name.last}}"
     folder: "/src/_data/contributors"
     media_folder: "/src/guideImg/profileImg"
     public_folder: "/guideImg/profileImg"
     fields:
       - { label: "Username", name: "key", widget: "string", hint: "This is not displayed anywhere but the URL, it needs to be unique and can only contain alphanumeric characters, e.g: jBloggs1" }
-      - name: "name"
-        widget: "list"
+      - label: "Name"
+        name: "name"
+        widget: "object"
         fields: 
           - { label: "First Name", name: first, widget: string, hint: "Your first name"}
           - { label: "Last Name", name: last, widget: string, hint: "Your last name"}
