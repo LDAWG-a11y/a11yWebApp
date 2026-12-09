@@ -209,6 +209,10 @@ So if you have agreed to review an unpublished guide or you want to hold off on 
 
 You may want to edit your information, from time to time, new job, new skill edit, add or remove socials, well you can do all of that from the Authors page.
 
+For a new author, enter their first and last names; the CMS assigns a username when the author is first saved. John Smith becomes `jsmith`, or the first available numbered alternative such as `jsmith1`. Published author usernames are checked without regard to case. Existing usernames are kept when editing a bio or changing a name, so guide references and author URLs remain unchanged.
+
+This CMS-only check does not reserve usernames across unpublished drafts or simultaneous saves by different editors. Publish a new author before creating another with the same name.
+
 The Bio field accepts plain text. Press Enter twice to leave a blank line between paragraphs.
 
 ## Access and Assistance for All Guidance
