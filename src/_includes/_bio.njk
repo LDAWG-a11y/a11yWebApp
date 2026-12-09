@@ -8,7 +8,18 @@
   </div>
   <div class="author-bio--lower">
     {%- if author.bio %}
-      <div class="author-bio__intro">{{ author.bio | safe }}</div>
+      <div class="author-bio__intro">
+        {%- if "</p>" in (author.bio | lower) %}
+          {{ author.bio | safe }}
+        {%- else %}
+          {%- set bio = author.bio | replace(r/\r\n?/g, "\n") | replace(r/\n\s*\n/g, "\n\n") %}
+          {%- for paragraph in bio.split("\n\n") %}
+            {%- if paragraph | trim %}
+              <p>{{ paragraph | trim | escape }}</p>
+            {%- endif %}
+          {%- endfor %}
+        {%- endif %}
+      </div>
     {%- endif %}
     <dl class="author-bio__meta">
       {%- if author.title %}

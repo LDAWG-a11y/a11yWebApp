@@ -209,6 +209,8 @@ So if you have agreed to review an unpublished guide or you want to hold off on 
 
 You may want to edit your information, from time to time, new job, new skill edit, add or remove socials, well you can do all of that from the Authors page.
 
+The Bio field accepts plain text. Press Enter twice to leave a blank line between paragraphs.
+
 ## Access and Assistance for All Guidance
 
 After being invited via email you may edit the AAA content, following the guidance above. There are a few small differences for your content which should be understood prior to creating new content.
