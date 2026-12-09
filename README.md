@@ -141,7 +141,7 @@ The accordion block takes 3 inputs:
 
 Our accordions are progressively enhanced, that means that as an author, all you are creating is a heading and a container to hold your content in, if a user does access your content without JavaScript enabled, they will get the Minimum Viable Content, the heading and some associated content. There's a bit of magic that goes on behind the scenes, which enhances that heading and content to be an accessible accordion, you don't need to worry about that though, as this happens automagically.
 
-Quick side note. When you initially create an accordion, it will be the blocks, if you save your page and come back later, you will see raw HTML in the rich text editor, this doesn't mean your accordion is broken and won't display correctly, it just means I have to figure some stuff out to keep it looking nice for us authors. If you do need to change anything, you would change the Title only between the `<h#>` [Your title] `</h#>` where the # represents the heading level 2 - 6, depending on your usage and the actual content would be between `<div class="accordion-panel">` [Your content]`</div>`. This is something to be aware of, I'll get it fixed as soon as I can figure it out and I get the time.
+When you save a guide and reopen it in Rich Text mode, CMS-created accordions remain editable blocks. Change the Heading Level, Title or Content fields without editing the saved HTML. Tip, Info and Warning callouts also reopen as editable blocks, including older callouts saved without a hidden label.
 
 ![Screenshot of the Add Component button in its expanded state, The Accordion option is highlighted and I have added arrows pointing to the Heading level, Title and Content blocks for the accordion](https://user-images.githubusercontent.com/112703337/215119423-11978bd4-039f-47ba-91f2-64c3c972b6c5.png)
 
@@ -163,7 +163,7 @@ How do I add a video, you may ask? Well, currently we need to go to YouTube and 
 - If you only have one video on the page, there is no need to change the text in the Summary input, if you have more than one, just make sure each are specific
 
 
-Much like the Accordion, this will display a block, but if you save and revisit, you will see raw HTML, I know, you're wondering if I even know what I'm doing, right? Don't worry, I'll get these fixed as soon as time permits, but at least we have those options right, even if they have little bits of snagging that need attention.
+Transcript containers also remain editable blocks when you save and reopen a guide in Rich Text mode. Use the Summary and Contents fields to make changes.
 
 ![Screenshot of the Add Component button expanded, the Transcript Container is highlighted and I have added arrows pointing to the Summary and Details inputs, the Summary input has a big red question mark added, as a rubbish attempt to say, we don't need to change this at all](https://user-images.githubusercontent.com/112703337/215125928-d14fbba8-5034-4847-93eb-3775b8620473.png)
 

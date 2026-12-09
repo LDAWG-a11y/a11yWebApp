@@ -53,7 +53,7 @@
           widget: 'string'
         }
       ],
-      pattern: /^\s*<div class="callout__tip"><span class="callout__icon"><strong class="visually-hidden">Tip: <\/strong><\/span><span class="callout__text">(.*?)<\/span><\/div>$/,
+      pattern: /^\s*<div class="callout__tip">\s*<span class="callout__icon">\s*(?:<strong class="visually-hidden">Tip: <\/strong>)?\s*<\/span>\s*<span class="callout__text">([\s\S]*?)<\/span>\s*<\/div>(?=\s|$)/,
       fromBlock: function(match) {
         return {
           tipCallout: match[1]
@@ -77,7 +77,7 @@
           widget: 'string'
         }
       ],
-      pattern: /^\s*<div class="callout__info"><span class="callout__icon"><strong class="visually-hidden">Info: <\/strong><\/span><span class="callout__text">(.*?)<\/span><\/div>$/,
+      pattern: /^\s*<div class="callout__info">\s*<span class="callout__icon">\s*(?:<strong class="visually-hidden">Info: <\/strong>)?\s*<\/span>\s*<span class="callout__text">([\s\S]*?)<\/span>\s*<\/div>(?=\s|$)/,
       fromBlock: function(match) {
         return {
           infoCallout: match[1]
@@ -101,7 +101,7 @@
           widget: 'string'
         }
       ],
-      pattern: /^\s*<div class="callout__warn"><span class="callout__icon"><strong class="visually-hidden">Warning: <\/strong><\/span><span class="callout__text">(.*?)<\/span><\/div>$/,
+      pattern: /^\s*<div class="callout__warn">\s*<span class="callout__icon">\s*(?:<strong class="visually-hidden">Warning: <\/strong>)?\s*<\/span>\s*<span class="callout__text">([\s\S]*?)<\/span>\s*<\/div>(?=\s|$)/,
       fromBlock: function(match) {
         return {
           warnCallout: match[1]
@@ -138,10 +138,10 @@
           widget: 'markdown'
         }
       ],
-      pattern: /^\s*<h([2-6]) class="accordion">(.*?)<\/h[2-6]>[\r\n]*\s*<div class="accordion__panel"><div>[\r\n]*(.*?)[\r\n]*\s*<\/div><\/div>$/,
+      pattern: /^\s*<h([2-6]) class="accordion">(.*?)<\/h\1>\s*<div class="accordion__panel">\s*<div>\s*([\s\S]*?)\s*<\/div>\s*<\/div>(?=\s|$)(?!\s*<\/div>)/,
       fromBlock: function(match) {
         return {
-          hLevel: match[1],
+          hLevel: Number(match[1]),
           title: match[2],
           content: match[3],
         };
@@ -204,7 +204,7 @@
         widget: 'markdown'
       }
     ],
-    pattern: /^\s*<details>$\s*?<summary>(.*?)<\/summary>\n\n(.*?)\n^<\/details>$/ms,
+    pattern: /^\s*<details>\s*<summary>(.*?)<\/summary>\s*([\s\S]*?)\s*<\/details>(?=\s|$)/,
     fromBlock: function(match) {
       return {
         summary: match[1],
