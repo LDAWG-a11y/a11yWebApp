@@ -1,0 +1,31 @@
+@use '../vendors/mq';
+
+.cms {
+  .audio-container {
+    margin-block-start: 1.5rem;
+    border-radius: .5rem;
+    padding: 1rem .5rem;
+    background-color: var(--color-bg--light);
+
+    @include mq.mq($from:md) {
+      padding: 1.5rem 1rem;
+    }
+
+    > :nth-child(1 of h1, h2, h3, h4, h5, h6) {
+      font-size: 1.75rem;
+    }
+
+    details {
+      margin-bottom: 0;
+    }
+
+    audio {
+      margin-block-end: 1rem;
+    }
+
+    figcaption {
+      margin-block-end: .75rem;
+    }
+  }
+}
+
