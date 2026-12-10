@@ -119,3 +119,42 @@ blockquote:not(.twitter-tweet)::before {
   width: 6px;
   background: rebeccapurple;
 }
+
+.guide-tags__add-button {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: .5rem 1rem;
+  border: 2px solid rebeccapurple;
+  border-radius: 5px;
+  background-color: rebeccapurple;
+  color: white;
+  cursor: pointer;
+
+  &:focus-visible {
+    background-color: #f4e1f4;
+    color: rebeccapurple;
+    outline: 2px solid rebeccapurple;
+    outline-offset: 2px;
+  }
+}
+
+.guide-tags__existing {
+  margin-top: 2rem;
+}
+
+.guide-tags__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
+  padding: .25rem .5rem;
+
+  list-style: none;
+  padding: 0;
+}
+
+.guide-tags__list > li {
+  padding: .25rem .5rem;
+  background-color: #fac9fa;
+  color: #333333;
+  font-weight: bold;
+}
