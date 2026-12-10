@@ -156,10 +156,10 @@
             }
           },
         }),
-        h('button', { type: 'button', onClick: this.addTag }, 'Add tag'),
+        h('button', { className: 'guide-tags__add-button', type: 'button', onClick: this.addTag }, 'Add tag'),
         h('p', { role: 'status' }, this.state.message),
-        h('p', {}, 'Existing tags'),
-        h('ul', {}, tags.map(tag => h('li', { key: tag }, tag))),
+        h('p', { className: 'guide-tags__existing' }, 'Existing tags'),
+        h('ul', { className: 'guide-tags__list' }, tags.map(tag => h('li', { key: tag }, tag))),
       );
     },
   });
