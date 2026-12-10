@@ -64,6 +64,7 @@ Similarly, if you are a screen reader user, there is one instance that is partic
 If anybody discovers these off ramps, by accident, they're not really part of the guide for learning or testing, they're just there for others who may be blocked from participation, so any effect they have should be ignored, just pretend they are not there.
 
 ### Another word of warning
+
 The site I made is ran by a couple of fictional tech bros, so expect some gentle mockery of that scene, just for funsies. The words on that site in no way reflect the views of anyone involved on this project, they're there just because some (not all) voices in that scene do say those things. don't worry, there's nothing to bad, it can just on occasion use dismissive and patronising language.
 
 ## So, let's dive in
@@ -213,8 +214,7 @@ Each accordion below will include the issues in that specific setion, using our 
 <h3 class="accordion">Sitewide answers</h3>
         <div class="accordion__panel">
           <div>
-
-#### There is no secondary navigation present
+            #### There is no secondary navigation present
 
 The only method of navigation is the primary navigation in the site's header, this fails SC 2.4.5 Multiple ways (AA). 
 
@@ -373,16 +373,13 @@ The best I have got is [this bookmarklet](http://3needs.org/en/testing/code/kb-s
 ##### Solution
 
 The solution I opted for was to map the "6" key (commonly used for "Help", across Gov UK sites) with the `accesskey` attribute, as that requires defined modifier keys which will depend on operating system and/or browser. Another solution could have just been to do away with the shortcut. What I never did, which I absolutely would in the real world, is tell people that this shortcut exists, otherwise, there's little point in having it, also, that instruction would need to be in visible text, not ARIA, because then it would still exclude the majority of folks.
-
-</div>
-
-</div>
+          </div>
+        </div>
 
 <h3 class="accordion">Home page issues</h3>
         <div class="accordion__panel">
           <div>
-
-#### Image lacks alt attribute or alternative
+            #### Image lacks alt attribute or alternative
 
 The circular image on the home page (which is just some rubbish blue graphic with some laptops in the circle, looking kinda techy) lacks an `alt` attribute, so fails  1.1.1 Text Alternatives.
 
@@ -467,16 +464,13 @@ Manual checking, again, using a contrast analyser will give ius the answer we ne
 ##### Solution
 
 As with all these other contrast issues, we simply increase the contrast to something more perceivable, I used the same colour `#ec5b36` as I did previously for the "A11y" part of the Problematically page title, as this was a variable I had used.
-
-</div>
-
-</div>
+          </div>
+        </div>
 
 <h3 class="accordion">Services page answers</h3>
         <div class="accordion__panel">
           <div>
-
-#### The page language is not set to English
+            #### The page language is not set to English
 
 The content of the page is English, yet the value of the `lang` attribute is set to `es` (Spanish), so does not accurately inform assistive tech of the correct language. This can cause some screen readers to use the wrong accents or language packs, etc. this fails SC 3.1.1 Language of Page (A). This is not something I recall ever encountering, I have found instances where some pages omit the lang attribute, altogether, but given we all make typos, it is possible to find a stray page with a typo in the value.
 
@@ -518,19 +512,25 @@ Again, I use Color Contrast Analyser for this.
 
 This text is "large" text and when I changed the variable, I ended up with 3.28:1, which passes, but remember, that's not the goal, the goal is to make it usable for as many folk as possible, so having more contrast will be better.
 
+#### Page has cropped text at 320px viewport width
+When viewing the page in Relow sizze (320px x 256px height), the content is cropped, either side, there's also no way to scroll horizontally. Because this happens at 320px, it fails 1.4.10 reflow (A) and as there is no horizontal scrolling, it also fails 1.4.4 Resize Text (AA), because at some other viewports, it's not possible to zoom to 200%. It's actually the image that causes this issue, as it does not scale down with the reast of the UI.
+
+##### How to find
+Visual inspection, after setting the viewport size to 1280px width and zooming to 400% (or by using a 320px wide device) and then confirming content is cropped.
+
+##### Solution
+We solve this by replacing the image with actual text. If the image was something that warranted being an image, we could simply constrain its dimensions with CSS using `height: auto;` and `max-width: 100%;`, but in this case, the image has no place being here, so we just delete it.
+
 #### Note
 
 Some of you may have been tempted to fail the incredibly small text, in the disclaimer section, you'd be right in saying it's inaccessible to many, but it doesn't actually fail anything. This is where we tend to use a Weakness or Advisory to communicate to the devs and designers that this is problematic and some users will struggle to read it, whilst others may not be able to make it out at all.
-
-</div>
-
-</div>
+          </div>
+        </div>
 
 <h3 class="accordion">About page answers</h3>
-  <div class="accordion__panel">
-    <div>
-
-#### Incorrect alt text for Brad and Chad
+        <div class="accordion__panel">
+          <div>
+            #### Incorrect alt text for Brad and Chad
 
 The alt text is mixed up for both Brad and Chad, or the images are. We don't really have any way of knowing for sure which one is actually Brad and which is Chad. What we do know is that in the container about Brad, the image has an alt attribute with a value of "Chad", so something is wrong, Either the image is wrong or the `alt` is, in which case it fails 1.1.1 Non-text Content (A) or could it be that the image and alt are actually correct but the whole thing is just in the wrong container? If that were the case, it wouldn't "technically" fail 1.1.1, as the image and `alt` would be correct, so what would it fail? I'd fail it on 1.1.1 regardless, but I would say I do not know who is who, so to me as an auditor, the `alt` and/or the image is wrong. If both are wrong, then 1.3.2 Meaningful Sequence (A) would apply, as visually, we have a distinct container for each "bro", their names are in the containers and a bit about them, so if we have an image of Chad (with correct `alt`) in Brad's container, then sequentially, it doesn't belong there. I honestly wouldn't go to that effort of justifying why it would fail 1.3.2, as in all probability, the image would be correct, but the `alt` would be wrong, so 1.1.1 would almost certainly be the correct call.
 
@@ -603,15 +603,13 @@ To test this without the ability of using a pointing device, Firefox is pretty h
 ##### Solution
 
 This is another instance of me breaking something by using less "conventional" code. For a button when we target it with JS, it's much more practical to use the `click` event, as this handles mouse clicks on the up event and also the correct keyboard presses, typically <kbd>Enter</kbd> and <kbd>Space</kbd> for `<button>` elements. I used `mousedown` on the broken page, when elsewhere I used the `click` event. To fix it, I simply used the `click` event across all pages
-
-</div>
+          </div>
         </div>
 
 <h3 class="accordion">Contact page answers</h3>
         <div class="accordion__panel">
           <div>
-
-#### Skip link does not bypass repeated content
+            #### Skip link does not bypass repeated content
 
 Did you notice the Skip Link is not functioning as it is supposed to, here? It advances focus to the first link in the navigation, which is of course naff. So, in this instance, a user has to press two keys to get to the first link, whereas if the Skip link weren't present, it would only take one keypress, so this Skip Link actually creates more effort for our users. That's kind of moot, anyway, as the repeated block of links cannot be skipped, so this fails 2.4.1 Bypass Blocks (A).
 
@@ -836,15 +834,13 @@ That dialog for the success message does not announce its presence, also, there 
 Wherever some form of notification or message appears, as a result of some change in the system, be that as a result of a user action or some other form of important information, then that should in most cases be announced. There are extensions and I think there was a bookmarklet that monitors or detects ARIA live regions, but it's much more relaible to use a screen reader.
 
 There is some nuance, here (isn't there always?), as auditors, we have to take a pragmattic approach. Let's take eBay, as an example, if we were bidding in the last moments of an auction, there would be an active timer on the page, every second that passed would be reflected by the timer. It's a change, it's important, however, it's not important enough to yell out every second to a screen reader user, as that would undoubtedly be annoying. The same could be said for some ticker style things (although, there should be a way to pause, stop or hide those), if the content is just repeating for eternity, then nobody wants to be constantly interrupted by "Slide 1, blah, blah, blah", "Slide 2, blah, blah, blah" ad infinitum.
-
-   </div>
+          </div>
         </div>
 
 <h3 class="accordion">Testimonials page answers</h3>
         <div class="accordion__panel">
           <div>
-
-#### What is that noise?
+            #### What is that noise?
 
 If you popped a screen reader on, you would undobtedly have been overwhelmed by the review cards, automated carousel thing, as it yells each new card at us, for infinity. This would be an awful experience for any screen reader user and it will make the page unusable, as it will interupt their ability to read anything else. Is this a sympom of another issue, kind of, yes, but it is an entirely different issue to a screen reader user. What I did, which as developers should seldom do (without good reason) is use `aria-live="assertive"` and I made the entire carousel a live region shouting out all updates. I knew what I was doing when I created it, in that I intentionally made the slides appear for a very brief time, knowing full well a screen reader would not really have chance to read out an entire slide before the next one rudely interrupted. Sure, screen reader users typically have the speech rate set very high, but, to the best of my knowledge, that's for scanning content, as opposed to consuming it? (just an assumption based upon the few screen reader users I have met and a couple of others I have watched online).
 
@@ -948,8 +944,7 @@ Sometimes I write it up as the site doesn't obviously appear to be in the financ
 ##### Solution
 
 We solve multiple issues with the carousel by making it not a carousel. Sure, in the real world we're unlikely to have that kind of clout, I built this site, so in essence I have full control over everything. I chose not to use a carousel because we have four reviews. Is a carousel worth it for just four reviews? Nope. If we had a property sale site and there were 20, 30 or more images of the house, in all likelihood we're not going to have any luck convincing the site owners to not use a carousel. Carousels naturally get a lot of hate, because they are mostly rubbish, but in some situations a well made accessible carousel may actually be the right call, as it can declutter a page. If you're not interested in seeing 200 images from an event, you can al least skip by the carousel, I suppose. But, then of course, a bad carousel is absolutely never acceptable.
-
-</div>
+          </div>
         </div>
 
 ## Wrapping up
