@@ -145,6 +145,8 @@ When you save a guide and reopen it in Rich Text mode, CMS-created accordions re
 
 Accordion and transcript content editors have their own scroll area, keeping their toolbar visible as you scroll through long content. When editing a component in a guide, the main formatting toolbar is disabled: use the toolbar inside the component's content editor instead. Click ordinary guide text to use the main toolbar again.
 
+Accordion content is formatted in the CMS preview and on the website, including headings at the start of the content. Edit an affected accordion in an older guide and save once to update its saved markup before publishing.
+
 ![Screenshot of the Add Component button in its expanded state, The Accordion option is highlighted and I have added arrows pointing to the Heading level, Title and Content blocks for the accordion](https://user-images.githubusercontent.com/112703337/215119423-11978bd4-039f-47ba-91f2-64c3c972b6c5.png)
 
 ##### Transcript Container

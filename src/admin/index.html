@@ -145,29 +145,46 @@
           widget: 'component-markdown'
         }
       ],
-      pattern: /^\s*<h([2-6]) class="accordion">(.*?)<\/h\1>\s*<div class="accordion__panel">\s*<div>\s*([\s\S]*?)\s*<\/div>\s*<\/div>(?=\s|$)(?!\s*<\/div>)/,
+      pattern: /^\s*<h([2-6]) class="accordion">(.*?)<\/h\1>\s*<div class="accordion__panel">\s*<div>([\s\S]*?)<\/div>\s*<\/div>(?=\s|$)(?!\s*<\/div>)/,
       fromBlock: function(match) {
+        let content = match[3];
+        // Remove the old CMS template's indentation without stripping Markdown code indentation.
+        if (/^\r?\n {12}/.test(content) && /\r?\n {10}$/.test(content)) {
+          content = content.replace(/^\r?\n {12}/, '').replace(/\r?\n {10}$/, '');
+        } else {
+          content = content.replace(/^(?:\r?\n){2}/, '').replace(/(?:\r?\n){2}$/, '');
+        }
         return {
           hLevel: Number(match[1]),
           title: match[2],
-          content: match[3],
+          content,
         };
       },
       toBlock: function(data) {
         return `<h${data.hLevel} class="accordion">${data.title}</h${data.hLevel}>
-        <div class="accordion__panel">
-          <div>
-            ${data.content}
-          </div>
-        </div>`;
+<div class="accordion__panel">
+<div>
+
+${data.content}
+
+</div>
+</div>`;
       },
-      toPreview: function(data) {
-        return `<h${data.hLevel} class="accordion">${data.title}</h${data.hLevel}>
-        <div class="accordion__panel">
-          <div>
-            ${data.content}
-          </div>
-        </div>`;
+      toPreview: function(data, getAsset, fields) {
+        return h('div', {},
+          h(`h${data.hLevel}`, { className: 'accordion' }, data.title),
+          h('div', { className: 'accordion__panel' },
+            h('div', {},
+              h(CMS.getWidget('markdown').preview, {
+                value: data.content,
+                getAsset,
+                field: fields.find(field => field.get('name') === 'content'),
+                resolveWidget: CMS.resolveWidget,
+                getRemarkPlugins: CMS.getRemarkPlugins,
+              }),
+            ),
+          ),
+        );
       },
     })
 
