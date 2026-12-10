@@ -22,7 +22,7 @@ collections:
       - { label: "Table of Contents (TOC)", name: "toc", widget: "boolean", default: false, hint: "Only add a TOC if there 4 or more heading 2s" }
       - { label: "Tags", name: "tags", widget: "guide-tag-relation", collection: "guideTags", file: "catalogue", value_field: "tags.*", search_fields: ["tags.*"], display_fields: ["tags.*"], multiple: true, min: 1, max: 5, options_length: 1000, hint: "Select between one and five tags. Publish new tags before using them. [Add a new tag (opens in a new tab)](/admin/#/collections/guideTags/entries/catalogue)." }
       - { label: "Include files", name: "file", widget: "file", required: false, media_folder: "/src/docs", public_folder: "/public/docs", media_library: {config: {multiple: true}} }
-      - { label: "Page content", name: "body", widget: "markdown" }
+      - { label: "Page content", name: "body", widget: "guide-markdown" }
       - { label: "isGuide", name: "isGuide", default: true, widget: "hidden" }
   - name: "guideTags"
     label: "Guide Tags"

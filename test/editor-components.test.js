@@ -83,3 +83,53 @@ test('transcripts reopen multiline content and stop before adjacent transcripts'
     summary: 'Transcript', contents: 'Text.',
   });
 });
+
+function getMarkdownControls() {
+  const widgets = {};
+  const CMS = {
+    getWidget: () => ({ control: 'markdown' }),
+    registerWidget: (name, control) => { widgets[name] = control; },
+  };
+  const h = (type, props, ...children) => ({ type, props, children });
+  vm.runInNewContext(fs.readFileSync(path.join(root, 'src/admin/component-editors.js'), 'utf8'), {
+    CMS, h, createClass: methods => methods,
+  });
+  return widgets;
+}
+
+test('main formatting is disabled while editing a component and restored for ordinary guide text', () => {
+  const control = Object.create(getMarkdownControls()['guide-markdown']);
+  control.state = control.getInitialState();
+  control.props = { value: 'Keep all guide content.' };
+  control.setState = update => Object.assign(control.state, update);
+  const event = inComponent => ({
+    target: { closest: selector => selector === '[data-slate-editor]' || inComponent ? {} : null },
+  });
+  control.onEditorInteraction(event(true));
+  let rendered = control.render();
+  assert.equal(rendered.children[1].props.isDisabled, true);
+  assert.equal(rendered.children[1].props.value, control.props.value);
+  assert.equal(rendered.children[0].props.role, 'status');
+  control.onEditorInteraction({ target: { closest: () => null } });
+  assert.equal(control.state.editingComponent, true, 'main toolbar interaction must not release the guard');
+  control.onEditorInteraction(event(false));
+  rendered = control.render();
+  assert.equal(rendered.children[1].props.isDisabled, false);
+  control.props.isDisabled = true;
+  assert.equal(control.render().children[1].props.isDisabled, true);
+});
+
+test('nested editor events do not reach the outer editor or prevent normal editing', () => {
+  const control = Object.create(getMarkdownControls()['component-markdown']);
+  control.props = { field: { get: () => 'Content' }, value: 'Keep the accordion content.' };
+  const rendered = control.render();
+  for (const name of ['onClick', 'onFocus', 'onKeyDown']) {
+    let stopped = false;
+    rendered.props[name]({
+      stopPropagation: () => { stopped = true; },
+      preventDefault: () => assert.fail('normal editing and keyboard scrolling must remain available'),
+    });
+    assert.equal(stopped, true);
+  }
+  assert.equal(rendered.children[0].props.value, control.props.value);
+});

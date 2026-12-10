@@ -143,6 +143,8 @@ Our accordions are progressively enhanced, that means that as an author, all you
 
 When you save a guide and reopen it in Rich Text mode, CMS-created accordions remain editable blocks. Change the Heading Level, Title or Content fields without editing the saved HTML. Tip, Info and Warning callouts also reopen as editable blocks, including older callouts saved without a hidden label.
 
+Accordion and transcript content editors have their own scroll area, keeping their toolbar visible as you scroll through long content. When editing a component in a guide, the main formatting toolbar is disabled: use the toolbar inside the component's content editor instead. Click ordinary guide text to use the main toolbar again.
+
 ![Screenshot of the Add Component button in its expanded state, The Accordion option is highlighted and I have added arrows pointing to the Heading level, Title and Content blocks for the accordion](https://user-images.githubusercontent.com/112703337/215119423-11978bd4-039f-47ba-91f2-64c3c972b6c5.png)
 
 ##### Transcript Container
